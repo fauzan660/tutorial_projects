@@ -1,0 +1,130 @@
+[
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "CORS",
+        "importPath": "flask_cors",
+        "description": "flask_cors",
+        "isExtraImport": true,
+        "detail": "flask_cors",
+        "documentation": {}
+    },
+    {
+        "label": "pickle",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pickle",
+        "description": "pickle",
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "nltk",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "nltk",
+        "description": "nltk",
+        "detail": "nltk",
+        "documentation": {}
+    },
+    {
+        "label": "word_tokenize",
+        "importPath": "nltk.tokenize",
+        "description": "nltk.tokenize",
+        "isExtraImport": true,
+        "detail": "nltk.tokenize",
+        "documentation": {}
+    },
+    {
+        "label": "stopwords",
+        "importPath": "nltk.corpus",
+        "description": "nltk.corpus",
+        "isExtraImport": true,
+        "detail": "nltk.corpus",
+        "documentation": {}
+    },
+    {
+        "label": "string",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "string",
+        "description": "string",
+        "detail": "string",
+        "documentation": {}
+    },
+    {
+        "label": "PorterStemmer",
+        "importPath": "nltk.stem.porter",
+        "description": "nltk.stem.porter",
+        "isExtraImport": true,
+        "detail": "nltk.stem.porter",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess_text",
+        "kind": 2,
+        "importPath": "files.server",
+        "description": "files.server",
+        "peekOfCode": "def preprocess_text(text):\n    text = text.lower()\n    text = word_tokenize(text)\n    y = []\n    for words in text:\n        if words.isalnum():\n            y.append(words)\n    text = y[:]\n    y.clear()\n    for i in text:",
+        "detail": "files.server",
+        "documentation": {}
+    },
+    {
+        "label": "spam_classifier",
+        "kind": 2,
+        "importPath": "files.server",
+        "description": "files.server",
+        "peekOfCode": "def spam_classifier(incoming_data):\n    tfidf = pickle.load(open('files/vectorizer (1).pkl', 'rb'))\n    model = pickle.load(open('files/model (1).pkl', 'rb'))\n    transformed_sms = preprocess_text(incoming_data)\n    vector_input = tfidf.transform([transformed_sms])\n    result = model.predict(vector_input)[0]\n    if result == 1:\n        return \"Spam\"\n    else:\n        return \"Not Spam\"",
+        "detail": "files.server",
+        "documentation": {}
+    },
+    {
+        "label": "receive_data",
+        "kind": 2,
+        "importPath": "files.server",
+        "description": "files.server",
+        "peekOfCode": "def receive_data():\n    try:\n        data = request.json.get('data')\n        if not data:\n            return jsonify({\"error\": \"No data provided\"}), 400\n        result = spam_classifier(data)\n        response = {\n            \"message\": \"Data classified successfully!\",\n            \"originalData\": data,\n            \"Classified data\": result",
+        "detail": "files.server",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "files.server",
+        "description": "files.server",
+        "peekOfCode": "app = Flask(__name__)\nCORS(app)  # Enable CORS for all routes\nps = PorterStemmer()\nnltk.download('punkt')\nnltk.download('stopwords')\n# Preprocessing function\ndef preprocess_text(text):\n    text = text.lower()\n    text = word_tokenize(text)\n    y = []",
+        "detail": "files.server",
+        "documentation": {}
+    },
+    {
+        "label": "ps",
+        "kind": 5,
+        "importPath": "files.server",
+        "description": "files.server",
+        "peekOfCode": "ps = PorterStemmer()\nnltk.download('punkt')\nnltk.download('stopwords')\n# Preprocessing function\ndef preprocess_text(text):\n    text = text.lower()\n    text = word_tokenize(text)\n    y = []\n    for words in text:\n        if words.isalnum():",
+        "detail": "files.server",
+        "documentation": {}
+    }
+]

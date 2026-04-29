@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <link rel="stylesheet" href="static/style.css">
+
+</head>
+<body>
+
+
+<div class="container">
+    <h2>The Bill Form</h2>
+    <p>Fill in the form and click the button to get the results</p>
+    <form action="/results" method = "post">
+
+        <div class="hd">{{billform.amount.label}}</div> {{billform.amount}}
+        <br> <br>
+        <div class="hd">{{billform.period.label}}</div> {{billform.period}}
+        <hr>
+
+        <h4>First Person</h4>
+        <div class="hd">{{billform.name1.label}}</div> {{billform.name1}}
+        <br> <br>
+        <div class="hd">{{billform.d1.label}}</div> {{billform.d1}}
+        <hr>
+
+        <h4>Second Person</h4>
+        <div class="hd">{{billform.name2.label}}</div> {{billform.name2}}
+        <br> <br>
+        <div class="hd">{{billform.d2.label}}</div> {{billform.d2}}
+
+        <br> <br>
+        {{billform.button}}
+
+    </form>
+</div>
+</body>
+</html>

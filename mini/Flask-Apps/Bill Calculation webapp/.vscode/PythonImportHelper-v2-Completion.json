@@ -1,0 +1,402 @@
+[
+    {
+        "label": "Bill",
+        "importPath": "flatmates_bill.flat",
+        "description": "flatmates_bill.flat",
+        "isExtraImport": true,
+        "detail": "flatmates_bill.flat",
+        "documentation": {}
+    },
+    {
+        "label": "Flatmate",
+        "importPath": "flatmates_bill.flat",
+        "description": "flatmates_bill.flat",
+        "isExtraImport": true,
+        "detail": "flatmates_bill.flat",
+        "documentation": {}
+    },
+    {
+        "label": "PdfReport",
+        "importPath": "flatmates_bill.reports",
+        "description": "flatmates_bill.reports",
+        "isExtraImport": true,
+        "detail": "flatmates_bill.reports",
+        "documentation": {}
+    },
+    {
+        "label": "FileSharer",
+        "importPath": "flatmates_bill.reports",
+        "description": "flatmates_bill.reports",
+        "isExtraImport": true,
+        "detail": "flatmates_bill.reports",
+        "documentation": {}
+    },
+    {
+        "label": "webbrowser",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "webbrowser",
+        "description": "webbrowser",
+        "detail": "webbrowser",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "Client",
+        "importPath": "filestack",
+        "description": "filestack",
+        "isExtraImport": true,
+        "detail": "filestack",
+        "documentation": {}
+    },
+    {
+        "label": "FPDF",
+        "importPath": "fpdf",
+        "description": "fpdf",
+        "isExtraImport": true,
+        "detail": "fpdf",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "MethodView",
+        "importPath": "flask.views",
+        "description": "flask.views",
+        "isExtraImport": true,
+        "detail": "flask.views",
+        "documentation": {}
+    },
+    {
+        "label": "Form",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "StringField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "SubmitField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "flat",
+        "importPath": "flatmates_bill",
+        "description": "flatmates_bill",
+        "isExtraImport": true,
+        "detail": "flatmates_bill",
+        "documentation": {}
+    },
+    {
+        "label": "Bill",
+        "kind": 6,
+        "importPath": "flatmates_bill.flat",
+        "description": "flatmates_bill.flat",
+        "peekOfCode": "class Bill:\n    \"\"\"\n    Object that contains data about a bill, such as\n    total amount and period of the bill.\n    \"\"\"\n    def __init__(self, amount, period):\n        self.amount = amount\n        self.period = period\nclass Flatmate:\n    \"\"\"",
+        "detail": "flatmates_bill.flat",
+        "documentation": {}
+    },
+    {
+        "label": "Flatmate",
+        "kind": 6,
+        "importPath": "flatmates_bill.flat",
+        "description": "flatmates_bill.flat",
+        "peekOfCode": "class Flatmate:\n    \"\"\"\n    Creates a flatmate person who lives in the flat\n    and pays a share of the bill.\n    \"\"\"\n    def __init__(self, name, days_in_house):\n        self.name = name\n        self.days_in_house = days_in_house\n    def pays(self, bill, flatmate2):\n        weight = self.days_in_house / (self.days_in_house + flatmate2.days_in_house)",
+        "detail": "flatmates_bill.flat",
+        "documentation": {}
+    },
+    {
+        "label": "amount",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "amount = float(input(\"Hey user, enter the bill amount: \"))\nperiod = input(\"What is the bill period? E.g. December 2020: \")\nname1 = input(\"What is your name? \")\ndays_in_house1 = int(input(f\"How many days did {name1} stay in the house during the bill period? \"))\nname2 = input(\"What is the name of the other flatmate? \")\ndays_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "period",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "period = input(\"What is the bill period? E.g. December 2020: \")\nname1 = input(\"What is your name? \")\ndays_in_house1 = int(input(f\"How many days did {name1} stay in the house during the bill period? \"))\nname2 = input(\"What is the name of the other flatmate? \")\ndays_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "name1",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "name1 = input(\"What is your name? \")\ndays_in_house1 = int(input(f\"How many days did {name1} stay in the house during the bill period? \"))\nname2 = input(\"What is the name of the other flatmate? \")\ndays_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "days_in_house1",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "days_in_house1 = int(input(f\"How many days did {name1} stay in the house during the bill period? \"))\nname2 = input(\"What is the name of the other flatmate? \")\ndays_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "name2",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "name2 = input(\"What is the name of the other flatmate? \")\ndays_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "days_in_house2",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "days_in_house2 = int(input(f\"How many days did {name2} stay in the house during the bill period? \"))\nthe_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "the_bill",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "the_bill = Bill(amount, period)\nflatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "flatmate1",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "flatmate1 = Flatmate(name1, days_in_house1)\nflatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "flatmate2",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "flatmate2 = Flatmate(name2, days_in_house2)\nprint(f\"{flatmate1.name} pays: \", flatmate1.pays(the_bill, flatmate2))\nprint(f\"{flatmate2.name} pays: \", flatmate2.pays(the_bill, flatmate1))\npdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "pdf_report",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "pdf_report = PdfReport(filename=f\"{the_bill.period}.pdf\")\npdf_report.generate(flatmate1, flatmate2, the_bill)\nfile_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "file_sharer",
+        "kind": 5,
+        "importPath": "flatmates_bill.main",
+        "description": "flatmates_bill.main",
+        "peekOfCode": "file_sharer = FileSharer(filepath=pdf_report.filename)\nprint(file_sharer.share())",
+        "detail": "flatmates_bill.main",
+        "documentation": {}
+    },
+    {
+        "label": "PdfReport",
+        "kind": 6,
+        "importPath": "flatmates_bill.reports",
+        "description": "flatmates_bill.reports",
+        "peekOfCode": "class PdfReport:\n    \"\"\"\n    Creates a Pdf file that contains data about\n    the flatmates such as their names, their due amounts\n    and the period of the bill.\n    \"\"\"\n    def __init__(self, filename):\n        self.filename = filename\n    def generate(self, flatmate1, flatmate2, bill):\n        flatmate1_pay = str(round(flatmate1.pays(bill, flatmate2), 2))",
+        "detail": "flatmates_bill.reports",
+        "documentation": {}
+    },
+    {
+        "label": "FileSharer",
+        "kind": 6,
+        "importPath": "flatmates_bill.reports",
+        "description": "flatmates_bill.reports",
+        "peekOfCode": "class FileSharer:\n    def __init__(self, filepath, api_key=\"AViVqp7suSQWWEdrl6hf9z\"):\n        self.filepath = filepath\n        self.api_key = api_key\n    def share(self):\n        client = Client(self.api_key)\n        new_filelink = client.upload(filepath=self.filepath)\n        return new_filelink.url",
+        "detail": "flatmates_bill.reports",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"Scripts\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir] + os.environ.get(\"PATH\", \"\").split(os.pathsep))\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\Lib\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"Scripts\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir] + os.environ.get(\"PATH\", \"\").split(os.pathsep))\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\Lib\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir] + os.environ.get(\"PATH\", \"\").split(os.pathsep))\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\Lib\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"..\\Lib\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"..\\Lib\\site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": "venv.Scripts.activate_this",
+        "description": "venv.Scripts.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": "venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "HomePage",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class HomePage(MethodView):\n    def get(self):\n        return render_template(\"index.html\")\nclass BillFormPage(MethodView):\n    def get(self):\n        bill_form = BillForm()\n        return render_template('bill_form_page.html', billform= bill_form)\nclass ResultsPage(MethodView):\n    def post(self):\n        billform = BillForm(request.form)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "BillFormPage",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class BillFormPage(MethodView):\n    def get(self):\n        bill_form = BillForm()\n        return render_template('bill_form_page.html', billform= bill_form)\nclass ResultsPage(MethodView):\n    def post(self):\n        billform = BillForm(request.form)\n        the_bill = flat.Bill(float(billform.amount.data), billform.period.data)\n        flatmate1 = flat.Flatmate(billform.name1.data, float(billform.d1.data))\n        flatmate2 = flat.Flatmate(billform.name2.data, float(billform.d2.data))",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "ResultsPage",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class ResultsPage(MethodView):\n    def post(self):\n        billform = BillForm(request.form)\n        the_bill = flat.Bill(float(billform.amount.data), billform.period.data)\n        flatmate1 = flat.Flatmate(billform.name1.data, float(billform.d1.data))\n        flatmate2 = flat.Flatmate(billform.name2.data, float(billform.d2.data))\n        return render_template('results.html', name1 = flatmate1.name, amount1 = flatmate1.pays(the_bill, flatmate2),\n                               name2 = flatmate2.name, amount2 = flatmate2.pays(the_bill, flatmate1))\nclass BillForm(Form):\n    amount = StringField(\"Bill Amount: \")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "BillForm",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class BillForm(Form):\n    amount = StringField(\"Bill Amount: \")\n    period = StringField(\"Bill Period: \")\n    name1 = StringField(\"Name:\")\n    d1 = StringField(\"Days in house:\")\n    name2 = StringField(\"Name:\")\n    d2 = StringField(\"Days in house:\")\n    button = SubmitField(\"Calculate\")\napp.add_url_rule('/', view_func=HomePage.as_view('home_page'))\napp.add_url_rule('/bill', view_func=BillFormPage.as_view('bill_form_page'))",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "app = Flask(__name__)\nclass HomePage(MethodView):\n    def get(self):\n        return render_template(\"index.html\")\nclass BillFormPage(MethodView):\n    def get(self):\n        bill_form = BillForm()\n        return render_template('bill_form_page.html', billform= bill_form)\nclass ResultsPage(MethodView):\n    def post(self):",
+        "detail": "main",
+        "documentation": {}
+    }
+]
